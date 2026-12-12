@@ -1,0 +1,20 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:320px;background:#0a0a0a;color:#eee;font:13px/1.5 ui-monospace,"SF Mono",Menlo,Consolas,monospace;padding:16px}
+.k{font-size:10px;letter-spacing:.2em;color:#888;margin-bottom:6px}
+h1{font-size:18px;letter-spacing:.12em;color:#fff}
+.sub{color:#999;font-size:12px;margin-top:2px}
+header{border-bottom:1px solid #333;padding-bottom:12px;margin-bottom:12px}
+section{border-top:1px solid #222;padding-top:10px;margin-top:10px}
+.sw{display:flex;align-items:center;gap:10px;padding:5px 0;cursor:pointer;color:#ddd}
+.sw.main{font-weight:700;color:#fff;font-size:14px}
+.sw input{position:absolute;opacity:0;width:0;height:0}
+.sw span{flex:none;width:30px;height:16px;border:1px solid #777;position:relative;background:#111}
+.sw span::after{content:"";position:absolute;top:2px;left:2px;width:10px;height:10px;background:#555;transition:left .15s}
+.sw input:checked+span{border-color:#fff}
+.sw input:checked+span::after{left:16px;background:#fff}
+.sw input:disabled+span{opacity:.7}
+.sw input:focus-visible+span{outline:2px solid #fff;outline-offset:2px}
+.stat{margin-top:14px;padding:10px;border:1px solid #333;color:#aaa}
+.stat b{color:#fff;font-size:16px}
+footer{margin-top:12px;color:#777;font-size:11px}
+footer a{color:#ddd}

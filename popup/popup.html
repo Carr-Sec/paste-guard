@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'none'">
+<title>Paste Guard</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <div class="k">// CARR-SEC</div>
+    <h1>PASTE GUARD</h1>
+    <p class="sub">Stops private info before it reaches an AI chat.</p>
+  </header>
+
+  <label class="sw main"><input type="checkbox" id="enabled"><span></span>Guard is on</label>
+
+  <section>
+    <div class="k">CHECK FOR</div>
+    <label class="sw"><input type="checkbox" data-cat="secrets"><span></span>Passwords, API keys, tokens</label>
+    <label class="sw"><input type="checkbox" data-cat="money"><span></span>Card and bank numbers</label>
+    <label class="sw"><input type="checkbox" data-cat="identity"><span></span>SSN, birthday, ID numbers</label>
+    <label class="sw"><input type="checkbox" data-cat="contact"><span></span>Address, phone, email</label>
+  </section>
+
+  <section>
+    <div class="k">WHEN</div>
+    <label class="sw"><input type="checkbox" checked disabled><span></span>When I paste</label>
+    <label class="sw"><input type="checkbox" id="checkSend"><span></span>When I hit send (catches typing too)</label>
+  </section>
+
+  <div class="stat"><b id="caught">0</b> things caught so far</div>
+
+  <footer>Works on ChatGPT, Claude, Gemini, Copilot, Perplexity, DeepSeek, Grok, Mistral and Meta AI. Everything runs on your device. No internet access, no tracking.<br><a href="https://github.com/Carr-Sec/paste-guard" target="_blank" rel="noopener">Open source on GitHub</a></footer>
+  <script src="popup.js"></script>
+</body>
+</html>
